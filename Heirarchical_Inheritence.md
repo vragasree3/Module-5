@@ -31,6 +31,10 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+<img width="388" height="467" alt="image" src="https://github.com/user-attachments/assets/fa458035-4193-42bc-9445-8374f9376de1" />
 
+## Sample Output
+<img width="175" height="117" alt="image" src="https://github.com/user-attachments/assets/80005583-7f35-4b4b-a03e-915caa9e460f" />
+
+## Result
+The program shows that the Dog and Cat classes both inherit the ability to eat from the Animal class, and each can also perform its own action.
