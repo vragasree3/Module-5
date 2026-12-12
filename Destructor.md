@@ -21,13 +21,11 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-<img width="542" height="181" alt="Screenshot 2026-12-10 112401" src="https://github.com/user-attachments/assets/87244c10-d9a7-469e-8a76-3c698918974c" />
+<img width="460" height="285" alt="image" src="https://github.com/user-attachments/assets/5ead9b3d-94dd-4b83-9308-7c3276cd31a2" />
 
 
 ## 🧪 Output
-<img width="320" height="62" alt="Screenshot 2026-12-10 112406" src="https://github.com/user-attachments/assets/2d3b9197-f84f-48f9-b877-6c2e6aa23a23" />
-
+<img width="278" height="72" alt="image" src="https://github.com/user-attachments/assets/ef5f4352-a481-4e2f-af54-4ee68861201c" />
 
 ## Result
-Thus, the NumPy program to find the indices where elements of x are greater than or equal to the corresponding elements of y was written and executed successfully, and the output was verified.
-
+Thus, The program prints “Alive” when the object is created, then prints “Object is being destroyed.” when it is deleted.
