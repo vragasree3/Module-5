@@ -31,6 +31,11 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+<img width="518" height="561" alt="image" src="https://github.com/user-attachments/assets/54129377-4ac8-4979-8a1c-a07eee044ed8" />
+<img width="475" height="558" alt="image" src="https://github.com/user-attachments/assets/065318d5-fa5c-466a-9c33-185d2b3f4ea8" />
 
+## Sample Output
+<img width="263" height="275" alt="image" src="https://github.com/user-attachments/assets/612fb281-0cfc-464c-bec2-d7a4e71c5d9a" />
+
+## Result
+Thus, This Python project demonstrates **Hierarchical Inheritance** using a base class `Details` and two derived classes `Employee` and `Patient`. The program collects and displays details for both employees and patients was written and executed successfully, and the output was verified.
